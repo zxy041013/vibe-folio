@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", "Noto Sans SC", system-ui, sans-serif;
+  --font-sans: "Space Grotesk", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-chassis: #10171d;
+  --color-panel: #151e26;
+  --color-cream: #f3f1e7;
+}
+
+:root,
+html[data-accent="signal"] {
+  --accent: #ea6d2f;
+  --accent-rgb: 234, 109, 47;
+  --accent-name: "CH-01 SIGNAL";
+}
+
+html[data-accent="phosphor"] {
+  --accent: #2dd4bf;
+  --accent-rgb: 45, 212, 191;
+  --accent-name: "CH-02 PHOSPHOR";
+}
+
+html[data-accent="cobalt"] {
+  --accent: #38bdf8;
+  --accent-rgb: 56, 189, 248;
+  --accent-name: "CH-03 COBALT";
+}
+
+@layer base {
+  html {
+    background-color: var(--color-chassis);
+    color: var(--color-cream);
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: #0b1015;
+  }
+}
+
+/* Industrial hairline grid background utility */
+.lab-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(243, 241, 231, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 241, 231, 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Precision industrial hardware corner ticks */
+.hw-frame {
+  position: relative;
+  border: 1px solid rgba(243, 241, 231, 0.14);
+  background: rgba(13, 20, 26, 0.82);
+}
+
+.hw-frame::before,
+.hw-frame::after {
+  content: "";
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  pointer-events: none;
+}
+
+.hw-frame::before {
+  top: -1px;
+  left: -1px;
+  border-top: 1.5px solid var(--accent);
+  border-left: 1.5px solid var(--accent);
+}
+
+.hw-frame::after {
+  right: -1px;
+  bottom: -1px;
+  border-right: 1.5px solid var(--accent);
+  border-bottom: 1.5px solid var(--accent);
+}
+
+@keyframes bioEnter {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes eqPulse {
+  0%,
+  100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-bio-enter {
+  animation: bioEnter 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-eq-bar {
+  transform-origin: bottom;
+  animation: eqPulse 0.75s ease-in-out infinite;
+}
+
+/* Custom sleek scrollbar for horizontal works rail */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
