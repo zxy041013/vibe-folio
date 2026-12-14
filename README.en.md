@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Industrial Hardware Lab · 120FPS Sequence-Driven Interactive Portfolio Starter</strong><br />
-  <a href="./README.md">简体中文</a> · <a href="./README.en.md">English</a>
+  <a href="https://zxy041013.github.io/vibe-folio/">Live Demo</a> · <a href="./README.md">简体中文</a> · <a href="./README.en.md">English</a>
 </p>
 
 ![VIBE.LAB Hero Preview](./docs/preview-hero.jpg)

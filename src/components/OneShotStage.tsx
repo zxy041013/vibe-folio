@@ -18,6 +18,7 @@ import {
   Sliders,
   X,
 } from 'lucide-react';
+import { assetUrl } from '../lib/assetUrl';
 import {
   preloadFrameSequence,
   resolveNearestFrame,
@@ -249,17 +250,17 @@ export function OneShotStage({
 
   useEffect(() => {
     const bImg = new Image();
-    bImg.src = '/media/demo/bio-pose.jpg';
+    bImg.src = assetUrl('/media/demo/bio-pose.jpg');
     bImg.onload = () => {
       bioFallbackRef.current = bImg;
     };
     const sImg = new Image();
-    sImg.src = '/media/demo/sofa-pose.jpg';
+    sImg.src = assetUrl('/media/demo/sofa-pose.jpg');
     sImg.onload = () => {
       sofaFallbackRef.current = sImg;
     };
     const oImg = new Image();
-    oImg.src = '/media/demo/outro-fall.jpg';
+    oImg.src = assetUrl('/media/demo/outro-fall.jpg');
     oImg.onload = () => {
       outroFallbackRef.current = oImg;
     };
@@ -973,7 +974,7 @@ export function OneShotStage({
 
                       <div className="relative aspect-video w-full overflow-hidden">
                         <img
-                          src={work.cover.src}
+                          src={assetUrl(work.cover.src)}
                           alt={work.cover.alt}
                           className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
                         />
@@ -1223,14 +1224,14 @@ export function OneShotStage({
                   >
                     <div className="group relative">
                       <img
-                        src={media.src}
+                        src={assetUrl(media.src)}
                         alt={media.caption || activeWork.title}
-                        onClick={() => setZoomedSrc(media.src)}
+                        onClick={() => setZoomedSrc(assetUrl(media.src))}
                         className="w-full cursor-zoom-in object-cover"
                       />
                       <button
                         type="button"
-                        onClick={() => setZoomedSrc(media.src)}
+                        onClick={() => setZoomedSrc(assetUrl(media.src))}
                         className="absolute right-3 bottom-3 inline-flex cursor-pointer items-center gap-1.5 border border-white/25 bg-[#0b1116]/85 px-3 py-1 text-xs text-white opacity-0 transition group-hover:opacity-100"
                       >
                         <Maximize2 className="h-3 w-3" />

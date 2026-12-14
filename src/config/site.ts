@@ -18,7 +18,7 @@ export const siteConfig: SiteSettings = {
   email: 'hello@vibelab.dev',
   location: '中国 · UTC+8',
   socials: [
-    { label: 'GitHub', url: 'https://github.com' },
+    { label: 'GitHub', url: 'https://github.com/zxy041013/vibe-folio' },
     { label: 'X / Twitter', url: 'https://x.com' },
     { label: '小红书 / 抖音', url: 'https://www.xiaohongshu.com' },
   ],

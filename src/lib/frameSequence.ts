@@ -1,3 +1,5 @@
+import { assetUrl } from './assetUrl';
+
 export type DrawableFrame = ImageBitmap | HTMLImageElement;
 
 const CACHE_TAG = 'v8-prod';
@@ -56,7 +58,7 @@ export function preloadFrameSequence(
 
   const loadOne = async (i: number) => {
     const filename = `frame_${String(i + 1).padStart(4, '0')}.jpg`;
-    const url = `${dir}/${filename}?${CACHE_TAG}`;
+    const url = assetUrl(`${dir}/${filename}?${CACHE_TAG}`);
     try {
       const res = await fetch(url, { cache: 'force-cache' });
       if (!res.ok || cancelled) return;

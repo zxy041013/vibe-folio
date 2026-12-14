@@ -353,7 +353,7 @@ const EN_SITE_CONFIG: SiteSettings = {
     'Open to open-source collaboration, AI product co-creation, technical chats, and indie partnerships.',
   location: 'CHINA · UTC+8',
   socials: [
-    { label: 'GITHUB', url: 'https://github.com' },
+    { label: 'GITHUB', url: 'https://github.com/zxy041013/vibe-folio' },
     { label: 'X / TWITTER', url: 'https://x.com' },
     { label: 'REDNOTE / DOUYIN', url: 'https://www.xiaohongshu.com' },
   ],

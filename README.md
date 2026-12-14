@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>工业硬件实验室风 · 120FPS 实时序列帧个人作品集开源框架</strong><br />
-  <a href="./README.md">简体中文</a> · <a href="./README.en.md">English</a>
+  <a href="https://zxy041013.github.io/vibe-folio/">在线演示 (Live Demo)</a> · <a href="./README.md">简体中文</a> · <a href="./README.en.md">English</a>
 </p>
 
 ![VIBE.LAB 预览截图](./docs/preview-hero.jpg)

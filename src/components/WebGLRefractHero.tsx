@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowDownRight, Command } from 'lucide-react';
+import { assetUrl } from '../lib/assetUrl';
 import {
   preloadFrameSequence,
   resolveNearestFrame,
@@ -71,7 +72,7 @@ export function WebGLRefractHero({
 
   useEffect(() => {
     const img = new Image();
-    img.src = '/media/hero-orbit/frame_0001.jpg?v8-prod';
+    img.src = assetUrl('/media/hero-orbit/frame_0001.jpg?v8-prod');
     img.onload = () => {
       fallbackImgRef.current = img;
       lastDrawnFrameRef.current = null;
